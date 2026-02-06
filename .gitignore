@@ -1,0 +1,16 @@
+# Eclipse project files
+.settings/
+.classpath
+.project
+
+# Build output
+build/
+target/
+
+# IDE files
+*.iml
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
